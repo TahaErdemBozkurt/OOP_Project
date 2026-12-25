@@ -1,0 +1,6 @@
+# Bakim Kayit Dosyasi (Ayrac: ;)
+PERIYODIK;1001;SRV-101;2026-10-15 10:30;Ahmet Yilmaz;SSL sertifika yenileme ve guvenlik yamasi uygulandi;90;12;true;1250.0
+PERIYODIK;1002;SRV-103;2026-11-01 14:15;Zeynep Kaya;Java-21 bellek optimizasyonu ve log temizligi yapildi;90;8;true;1400.0
+PERIYODIK;1003;SRV-105;2026-11-10 09:00;Mehmet Demir;PostgreSQL indeks bakimi ve yedek dogrulamasi tamamlandi;90;15;false;1850.0
+ARIZA;1004;SRV-104;2026-12-05 16:40;Elif Arslan;Yuksek CPU kullanimi ve bellek sizintisi incelemesi;ERR-CPU-04;20;0.0;INCELENIYOR
+ARIZA;1005;SRV-106;2026-12-08 21:10;Caner Ozturk;RAID-10 dizisinde disk bozulmasi tespit edildi;ERR-DISK-01;45;6800.0;ACIK
