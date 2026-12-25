@@ -1,0 +1,18 @@
+# Derlenmis Java dosyalari
+*.class
+out/
+bin/
+target/
+build/
+
+# IDE ayarlari
+.idea/
+*.iml
+.vscode/
+.project
+.classpath
+.settings/
+
+# Isletim sistemi gecici dosyalari
+.DS_Store
+Thumbs.db
